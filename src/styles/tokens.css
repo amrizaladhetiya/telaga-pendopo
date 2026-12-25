@@ -1,0 +1,47 @@
+/* ============================================================================
+   TELAGA · Pendopo — Heritage Color & Typography Tokens
+   Local bundled fonts (@font-face declared in index.html):
+   Cormorant Garamond (SIL OFL) & Jost (SIL OFL)
+   ============================================================================ */
+
+:root {
+  /* Heritage Palette */
+  --forest: #183d34;
+  --forest-deep: #112b24;
+  --teak-dark: #39261c;
+  --teak-deeper: #241710;
+  --wood-natural: #78543a;
+  --antique-gold: #b79658;
+  --champagne: #e4cfab;
+  --warm-ivory: #f7f1e6;
+  --warm-sand: #eee4d2;
+  --soft-cream: #fff9f0;
+  --ink: #2c1e16;
+  --ink-muted: #5d473a;
+  --ink-light: #f6efe2;
+  --ink-light-muted: rgba(246, 239, 226, 0.78);
+
+  /* Editorial Hairlines */
+  --rule-dark: rgba(57, 38, 28, 0.16);
+  --rule-gold: rgba(183, 150, 88, 0.38);
+  --rule-light: rgba(228, 207, 171, 0.24);
+
+  /* Typography Families (2 intentional typefaces) */
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Jost', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Fluid Editorial Scale */
+  --text-xs: clamp(0.7rem, 0.66rem + 0.18vw, 0.78rem);
+  --text-sm: clamp(0.84rem, 0.8rem + 0.2vw, 0.94rem);
+  --text-base: clamp(0.95rem, 0.91rem + 0.22vw, 1.05rem);
+  --text-lg: clamp(1.12rem, 1.04rem + 0.4vw, 1.32rem);
+  --text-xl: clamp(1.5rem, 1.25rem + 1.15vw, 2.25rem);
+  --text-2xl: clamp(2.05rem, 1.55rem + 2.1vw, 3.35rem);
+  --text-hero: clamp(2.35rem, 1.7rem + 3vw, 4.35rem);
+
+  /* Layout Rhythm */
+  --desktop-stage-width: 45vw;
+  --section-pad-y: clamp(4.2rem, 8vw, 6.8rem);
+  --section-pad-x: clamp(1.25rem, 5vw, 3.6rem);
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}
